@@ -1,0 +1,1 @@
+{"endpoints":[{"description":"Spot price for a token. Use when you need the current price and not a historical series.","path":"/price"},{"description":"Service status object.","path":"/status"}]}
